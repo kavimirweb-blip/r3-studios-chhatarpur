@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>R3 Studios · Bridal Makeup Atelier by Ritu · Chhatarpur, New Delhi</title>
+<meta name="description" content="R3 Studios, the bridal makeup atelier of Ritu (Roop Rang by Ritu). Bridal, engagement and party makeup, hair, nails and makeup courses in Chhatarpur Enclave, New Delhi. 4.9★ on Google.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+ Concept 2 · "The atelier" — R3 Studios at the level of Geetanjali / Lakmé Salon.
+ Research 30 Nov 2026: Geetanjali (restraint, uppercase micro-nav, black box CTA, full-bleed slider, stats with hairlines, founder story, awards list, outline wordmark footer, black WhatsApp bar),
+ Lakmé Salon (bridal campaign hero "presents Maya", tall expanding service portraits with vertical labels, Instagram row), BBlunt (shop-by-concern cards with arrows).
+ Personality: assured, couture, calm.  One idea: a bridal campaign — "R3 Studios presents Roop Rang, the Bridal Collection" — with each look numbered like a runway.
+ Colour: white and ink, one deep rose (#8E1F3C), gold hairlines. Type: Bodoni Moda + Manrope light uppercase.
+ Signature: the five tall portraits that open one at a time (bridal, engagement, party, hair, nails), then a reserve-your-date panel with an inline calendar.
+*/
+:root{--ink:#121012;--ink2:#4A4448;--mute:#8C8489;--line:#E7E1E3;--rose:#8E1F3C;--rose2:#6E1530;--gold:#B8945A;--paper:#FAF8F6;--f-d:'Bodoni Moda',Didot,Georgia,serif;--f-u:'Manrope',system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:110px}
+body{background:#fff;color:var(--ink);font:300 16px/1.7 var(--f-u);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}input,select,textarea{font:inherit;color:inherit}a{color:inherit;text-decoration:none}
+:focus-visible{outline:1px solid var(--rose);outline-offset:3px}
+.wrap{width:min(1320px,100% - 48px);margin-inline:auto}
+.up{font:500 11.5px var(--f-u);letter-spacing:.28em;text-transform:uppercase}
+.d{font-family:var(--f-d);font-weight:400;line-height:1;letter-spacing:-.01em}
+.d i{font-style:italic;color:var(--rose)}
+.bx{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 30px;background:var(--ink);color:#fff;font:500 12px var(--f-u);letter-spacing:.24em;text-transform:uppercase;transition:background .3s}
+.bx:hover{background:var(--rose)}
+.bx.ol{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.bx.ol:hover{background:var(--ink);color:#fff}
+.bx.wh{background:#fff;color:var(--ink)}
+.ln{display:inline-flex;gap:10px;align-items:center;font:500 12px var(--f-u);letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:4px}
+.pv{background:var(--paper);color:var(--mute);text-align:center;font-size:12px;padding:6px 12px;letter-spacing:.04em}
+.pv a{color:var(--rose);text-decoration:underline}
+/* header */
+.util{border-bottom:1px solid var(--line);font-size:12px;color:var(--ink2);letter-spacing:.06em}
+.util .wrap{display:flex;gap:26px;height:36px;align-items:center;justify-content:space-between}
+.util .r{display:flex;gap:22px}
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr .t{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:block;text-align:left}
+.logo b{display:block;font:500 25px/1 var(--f-d);letter-spacing:.34em}
+.logo small{display:block;font:400 10px var(--f-u);letter-spacing:.42em;color:var(--mute);margin-top:6px}
+.nav{display:flex;justify-content:space-between;gap:10px;height:44px;align-items:center;border-top:1px solid var(--line)}
+.nav a{font:500 11.5px var(--f-u);letter-spacing:.26em;text-transform:uppercase;color:var(--ink2);position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--rose);transition:right .35s var(--ease)}
+.nav a:hover{color:var(--ink)}.nav a:hover::after{right:0}
+.hdr .rt{display:flex;gap:12px;align-items:center}
+.res{position:relative;height:46px;padding:0 16px;box-shadow:inset 0 0 0 1px var(--line);font:500 11.5px var(--f-u);letter-spacing:.2em;text-transform:uppercase;display:flex;gap:10px;align-items:center}
+.res .c{min-width:22px;height:22px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-size:11px;letter-spacing:0;transition:transform .3s}
+.res.bump .c{transform:scale(1.35)}
+.burger{display:none;width:46px;height:46px;box-shadow:inset 0 0 0 1px var(--line)}
+/* hero slider */
+.hero{position:relative;height:min(88vh,860px);min-height:560px;overflow:hidden;background:#1a1214;color:#fff}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s var(--ease)}
+.slide.on{opacity:1}
+.slide .bg{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr 1fr}
+.slide .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 7s linear}
+.slide.on .bg img{transform:scale(1)}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,10,14,.82) 0%,rgba(18,10,14,.45) 45%,rgba(18,10,14,.1) 75%),linear-gradient(0deg,rgba(18,10,14,.6),transparent 40%)}
+.cap{position:absolute;z-index:2;left:max(24px,calc((100vw - 1320px)/2));bottom:12%;max-width:640px}
+.cap .up{color:var(--gold)}
+.cap h1{font-size:clamp(46px,6vw,92px);margin:18px 0 6px}
+.cap h1 i{color:#F0D7A6}
+.cap .sub{font:italic 400 clamp(22px,2.2vw,30px) var(--f-d);color:#EBDCC9}
+.cap p{max-width:470px;color:#E2D6D9;margin:18px 0 30px}
+.cap .row{display:flex;gap:12px;flex-wrap:wrap}
+.dots{position:absolute;z-index:3;right:max(24px,calc((100vw - 1320px)/2));bottom:12%;display:flex;gap:10px;align-items:center}
+.dots button{width:36px;height:2px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
+.dots button.on::after{content:"";position:absolute;inset:0;background:#fff;animation:prog 6s linear forwards;transform-origin:left}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dots span{font:500 12px var(--f-u);letter-spacing:.2em;margin-left:8px}
+/* statement + stats */
+.sec{padding:120px 0}
+.st{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.st h2{font-size:clamp(34px,3.4vw,52px);line-height:1.08}
+.st p{color:var(--ink2);margin-top:22px;max-width:520px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:34px 40px}
+.stats div{border-top:1px solid var(--ink);padding-top:14px}
+.stats small{display:block;font:500 11px var(--f-u);letter-spacing:.28em;text-transform:uppercase;color:var(--mute)}
+.stats b{display:block;font:400 clamp(44px,4.4vw,68px)/1.05 var(--f-d);margin-top:8px}
+/* tall portraits (Lakmé innovation services) */
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.sh h2{font-size:clamp(40px,4.6vw,72px);margin-top:14px}
+.sh p{max-width:420px;color:var(--ink2)}
+.tall{display:flex;gap:10px;height:620px}
+.tl{position:relative;flex:1;overflow:hidden;transition:flex 1s var(--ease);cursor:pointer;text-align:left}
+.tl.on{flex:4.2}
+.tl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.tl::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,10,14,.82),rgba(18,10,14,.05) 55%);transition:opacity .6s}
+.tl .vt{position:absolute;left:50%;bottom:30px;z-index:2;color:#fff;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font:500 12px var(--f-u);letter-spacing:.34em;text-transform:uppercase;transition:opacity .4s;white-space:nowrap}
+.tl.on .vt{opacity:0}
+.tl .in{position:absolute;left:34px;right:34px;bottom:34px;z-index:2;color:#fff;opacity:0;transform:translateY(16px);transition:opacity .6s .35s,transform .6s .35s}
+.tl.on .in{opacity:1;transform:none}
+.tl .in .up{color:var(--gold)}
+.tl .in h3{font:400 clamp(34px,3.2vw,52px)/1 var(--f-d);margin:10px 0 10px}
+.tl .in p{color:#E7DDE0;max-width:440px;margin-bottom:20px;font-size:15px}
+.tl .in .row{display:flex;gap:10px;flex-wrap:wrap}
+/* the collection (runway) */
+.coll{background:var(--paper)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(260px,24vw,330px);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px;scrollbar-width:thin;scrollbar-color:var(--ink) var(--line)}
+.lk{scroll-snap-align:start}
+.lk .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#eee}
+.lk .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.lk:hover .ph img{transform:scale(1.05)}
+.lk .no{position:absolute;top:14px;left:14px;background:#fff;font:500 11px var(--f-u);letter-spacing:.24em;padding:6px 10px}
+.lk h4{font:400 26px/1.15 var(--f-d);margin:16px 0 4px}
+.lk p{font-size:14px;color:var(--mute)}
+.lk .ft{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.add{font:500 11.5px var(--f-u);letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:3px}
+.add.in{color:var(--rose);border-color:var(--rose)}
+.arr{display:flex;gap:8px}.arr button{width:50px;height:50px;box-shadow:inset 0 0 0 1px var(--ink);font-size:18px}
+.arr button:hover{background:var(--ink);color:#fff}
+/* founder */
+.fd{display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.fd .ph{position:relative;aspect-ratio:4/5;overflow:hidden}
+.fd .ph img{width:100%;height:100%;object-fit:cover}
+.fd .ph .cap2{position:absolute;left:0;bottom:0;background:#fff;padding:14px 20px;font:italic 400 20px var(--f-d)}
+.fd h2{font-size:clamp(46px,5vw,78px);margin:14px 0 24px}
+.fd p{color:var(--ink2);margin-bottom:16px;max-width:540px}
+.sig{font:italic 400 44px var(--f-d);color:var(--rose);margin-top:10px}
+/* occasion cards (BBlunt shop by concern) */
+.occ{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.oc{position:relative;aspect-ratio:3/4;overflow:hidden;color:#fff;text-align:left}
+.oc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.oc:hover img{transform:scale(1.06)}
+.oc::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,10,14,.75),transparent 55%)}
+.oc .t{position:absolute;left:20px;right:20px;bottom:20px;z-index:2;display:flex;justify-content:space-between;align-items:end;gap:10px}
+.oc b{font:400 30px/1 var(--f-d)}
+.oc small{display:block;font:400 13px var(--f-u);color:#E7DDE0;margin-top:6px}
+.oc .go{width:44px;height:44px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;flex:none;transition:transform .4s var(--ease)}
+.oc:hover .go{transform:rotate(-45deg)}
+/* reserve */
+.resv{background:var(--ink);color:#fff}
+.rg{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:start}
+.rg h2{font-size:clamp(44px,5vw,76px);margin:14px 0 18px}
+.rg h2 i{color:#F0D7A6}
+.rg .lead{color:#CFC6C9;max-width:460px}
+.pick{margin-top:34px}
+.pick h6{font:500 11px var(--f-u);letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:22px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{height:42px;padding:0 16px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);font-size:14px;transition:all .25s}
+.chip:hover{box-shadow:inset 0 0 0 1px #fff}
+.chip.on{background:#fff;color:var(--ink);box-shadow:none}
+.cal{background:#fff;color:var(--ink);padding:26px}
+.cal .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.cal .hd b{font:400 26px var(--f-d)}
+.cal .hd button{width:38px;height:38px;box-shadow:inset 0 0 0 1px var(--line)}
+.cg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cg span{font:500 10.5px var(--f-u);letter-spacing:.14em;color:var(--mute);padding:6px 0}
+.cg button{height:42px;font-size:14px;transition:background .2s}
+.cg button:hover:not(:disabled){background:var(--paper)}
+.cg button.on{background:var(--rose);color:#fff}
+.cg button:disabled{color:#CCC4C7;cursor:default}
+.cg button.td{box-shadow:inset 0 0 0 1px var(--ink)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
+.slots button{height:40px;box-shadow:inset 0 0 0 1px var(--line);font-size:13.5px}
+.slots button.on{background:var(--ink);color:#fff;box-shadow:none}
+.fl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.fl input{height:46px;border:0;box-shadow:inset 0 0 0 1px var(--line);padding:0 12px;outline:0;background:#fff}
+.fl input:focus{box-shadow:inset 0 0 0 1px var(--ink)}
+.summ{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
+.summ b{color:var(--ink);font-weight:500}
+.cal .bx{width:100%;margin-top:16px;background:#1FA855}.cal .bx:hover{background:#178a45}
+.err{color:#B3261E;font-size:13px;margin-top:8px;display:none}
+/* academy */
+.ac{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.co{border-top:1px solid var(--ink);padding-top:22px}
+.co .n{font:400 15px var(--f-d);color:var(--rose);font-style:italic}
+.co h3{font:400 34px/1.05 var(--f-d);margin:10px 0 12px}
+.co p{color:var(--ink2);font-size:15px;margin-bottom:16px}
+/* reviews as awards list */
+.rv{display:grid;grid-template-columns:1fr 1.3fr;gap:70px;align-items:start}
+.big{font:400 clamp(110px,13vw,190px)/.9 var(--f-d)}
+.big i{color:var(--rose)}
+.rl{display:grid;gap:0}
+.ri{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.ri:last-child{border-bottom:1px solid var(--line)}
+.ri small{font:500 11px var(--f-u);letter-spacing:.22em;color:var(--mute);text-transform:uppercase}
+.ri p{font:italic 400 26px/1.2 var(--f-d)}
+.ri span{display:block;font-size:13px;color:var(--mute);margin-top:8px;letter-spacing:.04em}
+/* instagram row */
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.ig a{position:relative;aspect-ratio:1;overflow:hidden}
+.ig img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.ig a:hover img{transform:scale(1.07)}
+/* visit */
+.vs{display:grid;grid-template-columns:1fr 1.2fr;gap:0;border:1px solid var(--line)}
+.vs .l{padding:56px}
+.vs h2{font-size:clamp(40px,4vw,62px);margin:14px 0 24px}
+.vr{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:15px}
+.vr span:first-child{font:500 11px var(--f-u);letter-spacing:.24em;text-transform:uppercase;color:var(--mute);padding-top:4px}
+.vs iframe{width:100%;height:100%;min-height:480px;border:0;filter:grayscale(1) contrast(1.05)}
+/* footer */
+.foot{background:#EFEDEC;padding:70px 0 110px;position:relative;overflow:hidden}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:30px;font-size:14px;color:var(--ink2);position:relative;z-index:2}
+.fg h6{font:500 11px var(--f-u);letter-spacing:.26em;text-transform:uppercase;color:var(--ink);margin-bottom:14px}
+.fg a{display:block;margin-bottom:6px}.fg a:hover{color:var(--rose)}
+.wm{font:500 clamp(90px,17vw,270px)/.8 var(--f-d);letter-spacing:.08em;color:transparent;-webkit-text-stroke:1px #C9C2C5;white-space:nowrap;margin-top:50px}
+.fine{font-size:12px;color:var(--mute);margin-top:30px;position:relative;z-index:2}
+/* WhatsApp bar (Geetanjali) */
+.wbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:#fff;height:44px;display:flex;align-items:center;justify-content:center;gap:10px;font:500 11.5px var(--f-u);letter-spacing:.24em;text-transform:uppercase}
+.wbar svg{flex:none}
+/* drawer */
+.scrim{position:fixed;inset:0;z-index:80;background:rgba(18,16,18,.5);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;z-index:90;top:0;right:0;bottom:0;width:min(440px,100%);background:#fff;transform:translateX(102%);transition:transform .5s var(--ease);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line)}
+.dh b{font:400 30px var(--f-d)}
+.x{width:42px;height:42px;box-shadow:inset 0 0 0 1px var(--line);font-size:20px}
+.db{flex:1;overflow:auto;padding:10px 26px}
+.li{display:grid;grid-template-columns:60px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.li img{width:60px;height:75px;object-fit:cover}
+.li b{display:block;font:400 21px/1.1 var(--f-d)}.li small{color:var(--mute);font-size:12.5px}
+.li .rm{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.df{padding:20px 26px 66px;border-top:1px solid var(--line)}
+.df .bx{width:100%}
+.empty{padding:60px 0;text-align:center;color:var(--mute)}
+.empty b{display:block;font:400 30px var(--f-d);color:var(--ink);margin-bottom:6px}
+.done{position:fixed;inset:0;z-index:100;background:#fff;display:none;place-items:center;text-align:center;padding:24px}
+.done.on{display:grid}
+.done h2{font-size:clamp(48px,7vw,90px);margin:14px 0}
+.toast{position:fixed;left:50%;bottom:60px;z-index:120;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:12px 20px;font-size:14px;transition:all .35s var(--ease);pointer-events:none}
+.toast.on{transform:translate(-50%,0);opacity:1}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}.reveal.in{opacity:1;transform:none}
+@media (max-width:1100px){.nav{gap:4px}.nav a{letter-spacing:.16em}.occ{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){
+ .util .l{display:none}.util .wrap{justify-content:center}
+ .nav{display:none;flex-direction:column;align-items:stretch;height:auto;padding:6px 0 14px}
+ .nav.open{display:flex}.nav a{padding:12px 0;border-bottom:1px solid var(--line)}
+ .burger{display:grid;place-items:center}
+ .res span.t{display:none}
+ .logo b{font-size:20px;letter-spacing:.26em}.logo small{letter-spacing:.3em;font-size:9px}
+ .hdr .t{height:66px}
+ .hero{height:86vh;min-height:520px}
+ .slide .bg{grid-template-columns:1fr}.slide .bg img:not(:first-child){display:none}
+ .cap{left:24px;right:24px;bottom:16%}
+ .dots{left:24px;right:auto;bottom:7%}
+ .st,.fd,.rg,.rv,.vs{grid-template-columns:1fr;gap:40px}
+ .tall{flex-direction:column;height:auto;gap:8px}
+ .tl{flex:none;height:86px;transition:height .9s var(--ease)}
+ .tl.on{height:520px}
+ .tl .vt{writing-mode:horizontal-tb;transform:none;left:20px;bottom:auto;top:50%;margin-top:-9px;font-size:12px}
+ .tl .in{left:22px;right:22px;bottom:24px}
+ .ac{grid-template-columns:1fr;gap:34px}
+ .ig{grid-template-columns:repeat(3,1fr)}
+ .vs .l{padding:28px}.vs iframe{min-height:320px}
+ .fg{grid-template-columns:1fr 1fr}
+ .sec{padding:80px 0}
+ .slots{grid-template-columns:repeat(3,1fr)}
+ .ri{grid-template-columns:1fr;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style></head>
+<body>
+<div class="pv">Design preview by Kavimir, concept 2 · photos from @r3__studios · bookings go to WhatsApp · <a href="index.html">see concept 1</a></div>
+<div class="util"><div class="wrap"><span class="l">B-07, Street 18, Chhatarpur Enclave Phase 2, New Delhi</span><span class="r"><span>★ 4.9 Google</span><a href="tel:+919871477092">+91 98714 77092</a><a target="_blank" rel="noopener" href="https://www.instagram.com/r3__studios/">Instagram</a></span></div></div>
+<header class="hdr"><div class="wrap">
+ <div class="t">
+  <a class="logo" href="#top"><b>R3 STUDIOS</b><small>ROOP RANG BY RITU</small></a>
+  <div class="rt"><button class="res" id="resBtn"><span class="t">Your appointment</span><span class="c" id="cnt">0</span></button><a class="bx" href="#reserve">Book an appointment</a><button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button></div>
+ </div>
+ <nav class="nav" id="nav"><a href="#services">Bridal</a><a href="#services">Makeup</a><a href="#collection">The collection</a><a href="#occasion">Hair &amp; nails</a><a href="#ritu">Ritu</a><a href="#academy">Academy</a><a href="#reviews">Reviews</a><a href="#visit">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero" id="hero">
+ <div class="slide on"><div class="bg"><img src="img/bride-red.jpg" alt=""><img src="img/bride-green.jpg" alt=""><img src="img/bride-gold.jpg" alt=""></div></div>
+ <div class="slide"><div class="bg"><img src="img/eng-silver.jpg" alt=""><img src="img/party-glam.jpg" alt=""><img src="img/eng-teal.jpg" alt=""></div></div>
+ <div class="slide"><div class="bg"><img src="img/hair-sleek.jpg" alt=""><img src="img/hair-gajra.jpg" alt=""><img src="img/hair-curls.jpg" alt=""></div></div>
+ <div class="cap" id="cap"></div>
+ <div class="dots" id="dots"></div>
+</section>
+
+<section class="sec wrap"><div class="st">
+ <div class="reveal"><span class="up" style="color:var(--rose)">Your vision, Ritu's hand</span><h2 class="d" style="margin-top:16px">Bridal artistry from Chhatarpur, trusted for over seven years.</h2><p>R3 Studios is a women-owned makeup atelier, salon and academy run by Ritu. Brides come for the bridal looks; they come back for the hair, the nails and the warmth of a studio where every face is finished by hand.</p><a class="ln" style="margin-top:28px" href="#ritu">Meet Ritu →</a></div>
+ <div class="stats reveal"><div><small>Google rating</small><b>4.9</b></div><div><small>Google reviews</small><b>50</b></div><div><small>Years in business</small><b>7+</b></div><div><small>Instagram community</small><b>4K</b></div></div>
+</div></section>
+
+<section class="sec wrap" id="services" style="padding-top:0">
+ <div class="sh"><div><span class="up" style="color:var(--rose)">Signature services</span><h2 class="d">One studio, <i>every look.</i></h2></div><p>Tap a portrait to open it. Add the services you need to your appointment and Ritu confirms the price for your date.</p></div>
+ <div class="tall" id="tall"></div>
+</section>
+
+<section class="sec coll" id="collection"><div class="wrap">
+ <div class="sh"><div><span class="up" style="color:var(--rose)">R3 Studios presents</span><h2 class="d">Roop Rang, <i>the bridal collection.</i></h2></div><div class="arr"><button data-s="-1" aria-label="Previous">←</button><button data-s="1" aria-label="Next">→</button></div></div>
+ <div class="rail" id="rail"></div>
+</div></section>
+
+<section class="sec wrap" id="ritu"><div class="fd">
+ <div class="ph reveal"><img src="img/bride-veil.jpg" alt="A bride in a pink lehenga in front of the R3 Studios arch"><span class="cap2">The R3 arch, Chhatarpur</span></div>
+ <div class="reveal"><span class="up" style="color:var(--rose)">The artist behind the studio</span><h2 class="d">Ritu</h2>
+  <p>Ritu founded R3 Studios, "Roop Rang by Ritu", in Chhatarpur Enclave as a studio where a bride feels looked after from the first trial to the last pin. Today it is a full salon and academy, and the work travels with its brides, in Delhi and beyond.</p>
+  <p>Her clients describe her as "a phenomenal makeup artist", and the studio holds a 4.9 rating on Google.</p>
+  <div class="sig">Ritu</div></div>
+</div></section>
+
+<section class="sec wrap" id="occasion" style="padding-top:0">
+ <div class="sh"><div><span class="up" style="color:var(--rose)">Book by occasion</span><h2 class="d">What's the <i>occasion?</i></h2></div></div>
+ <div class="occ" id="occ"></div>
+</section>
+
+<section class="sec resv" id="reserve"><div class="wrap rg">
+ <div class="reveal">
+  <span class="up" style="color:var(--gold)">Reserve your date</span>
+  <h2 class="d">Bridal dates go <i>fast.</i></h2>
+  <p class="lead">Choose your services, your date and a time. We send it to Ritu on WhatsApp; she confirms the price and your slot in one reply.</p>
+  <div class="pick"><h6>Services</h6><div class="chips" id="svcChips"></div><h6>Where</h6><div class="chips" id="where"><button class="chip on">At the studio</button><button class="chip">At my venue</button><button class="chip">Destination</button></div><h6>People</h6><div class="chips" id="ppl"><button class="chip on">Just me</button><button class="chip">2–3</button><button class="chip">4+</button></div></div>
+ </div>
+ <div class="cal reveal" id="calBox"></div>
+</div></section>
+
+<section class="sec wrap" id="academy">
+ <div class="sh"><div><span class="up" style="color:var(--rose)">R3 Academy</span><h2 class="d">Learn from <i>Ritu.</i></h2></div><p>Courses from Ritu's Instagram highlights. Batches, duration and fees are shared on WhatsApp.</p></div>
+ <div class="ac">
+  <div class="co reveal"><span class="n">I.</span><h3>Self makeup course</h3><p>Everyday and party looks you can do yourself, the right way.</p><a class="ln" data-wa="Hi Ritu! I'd like details of the R3 Self makeup course.">Enquire →</a></div>
+  <div class="co reveal"><span class="n">II.</span><h3>Beauty course</h3><p>The salon skills behind a confident beauty professional.</p><a class="ln" data-wa="Hi Ritu! I'd like details of the R3 Beauty course.">Enquire →</a></div>
+  <div class="co reveal"><span class="n">III.</span><h3>Pro makeup course</h3><p>For students who want to work as makeup artists, with hands-on practice on real looks.</p><a class="ln" data-wa="Hi Ritu! I'd like details of the R3 Pro makeup course.">Enquire →</a></div>
+ </div>
+</section>
+
+<section class="sec coll" id="reviews"><div class="wrap rv">
+ <div class="reveal"><span class="up" style="color:var(--rose)">On Google</span><div class="big" style="margin-top:12px">4.<i>9</i></div><p style="color:var(--ink2);margin:8px 0 24px">from 50 reviews · women-owned</p><a class="bx ol" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=R3+studios+Chhatarpur+Enclave+New+Delhi">Read on Google</a></div>
+ <div class="rl reveal">
+  <div class="ri"><small>Makeup</small><div><p>"Ritu is a phenomenal makeup artist."</p><span>Shivani · Google review</span></div></div>
+  <div class="ri"><small>The studio</small><div><p>"An awesome place with an awesome owner."</p><span>Google review</span></div></div>
+  <div class="ri"><small>Hygiene</small><div><p>"Hygienic ambience, professional staff."</p><span>Google review</span></div></div>
+ </div>
+</div></section>
+
+<section class="sec wrap" style="padding-bottom:60px">
+ <div class="sh"><div><span class="up" style="color:var(--rose)">#R3Studios on Instagram</span><h2 class="d" style="font-size:clamp(34px,3.4vw,52px)">Fresh from <i>the studio.</i></h2></div><a class="bx ol" target="_blank" rel="noopener" href="https://www.instagram.com/r3__studios/">Follow</a></div>
+ <div class="ig" id="ig"></div>
+</section>
+
+<section class="sec wrap" id="visit" style="padding-top:40px"><div class="vs">
+ <div class="l"><span class="up" style="color:var(--rose)">Visit</span><h2 class="d">The <i>studio.</i></h2>
+  <div class="vr"><span>Address</span><span>B-07, Street No. 18, Chhatarpur Enclave Phase 2, New Delhi 110074</span></div>
+  <div class="vr"><span>Hours</span><span>Open daily, closes 8 pm<br><small style="color:var(--mute)">Opening time to confirm</small></span></div>
+  <div class="vr"><span>Phone</span><a href="tel:+919871477092">+91 98714 77092</a></div>
+  <div class="vr"><span>Bridal</span><span>At the studio, at your venue, or a destination wedding</span></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:26px"><a class="bx" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=R3+studios+Chhatarpur+Enclave+New+Delhi">Get directions</a><a class="bx ol" data-wa>WhatsApp</a></div>
+ </div>
+ <iframe title="Map to R3 Studios" loading="lazy" src="https://maps.google.com/maps?q=R3%20studios%20Chhatarpur%20Enclave%20Phase%202%20New%20Delhi&z=15&output=embed"></iframe>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+ <div class="fg"><div><h6>R3 Studios</h6><p>B-07, Street No. 18<br>Chhatarpur Enclave Phase 2<br>New Delhi 110074</p></div><div><h6>Services</h6><a href="#services">Bridal makeup</a><a href="#services">Engagement &amp; party</a><a href="#occasion">Hair</a><a href="#occasion">Nails</a></div><div><h6>Studio</h6><a href="#ritu">About Ritu</a><a href="#academy">Academy</a><a href="#reviews">Reviews</a><a href="#reserve">Book an appointment</a></div><div><h6>Connect</h6><a href="tel:+919871477092">+91 98714 77092</a><a target="_blank" rel="noopener" href="https://www.instagram.com/r3__studios/">Instagram</a><a target="_blank" rel="noopener" href="https://www.youtube.com/channel/UCXDiKTYs2Lylcyum7jXgsNQ">YouTube</a></div></div>
+ <div class="wm" aria-hidden="true">R3 STUDIOS</div>
+ <p class="fine">Design preview by Kavimir (concept 2). All photos are R3 Studios' own work from @r3__studios. Rating and quotes from Google. Prices are confirmed by the studio on WhatsApp.</p>
+</div></footer>
+
+<a class="wbar" data-wa><svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Message us on WhatsApp</a>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Your appointment"></aside>
+<div class="done" id="done"><div><span class="up" style="color:var(--rose)">Sent to R3 Studios</span><h2 class="d">Thank <i>you.</i></h2><p style="color:var(--ink2);max-width:440px;margin:0 auto 26px">WhatsApp has opened with your appointment typed out. Ritu will reply with the price and confirm your slot.</p><button class="bx" onclick="document.getElementById('done').classList.remove('on')">Back to the site</button></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const WA='919871477092',wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t||"Hi Ritu! I found R3 Studios online and would like to book an appointment.");
+$$('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+const I=k=>`img/${k}.jpg`;
+const SVC={bridal:{n:'Bridal makeup',img:'bride-red'},engagement:{n:'Engagement look',img:'eng-silver'},reception:{n:'Reception look',img:'bride-pink'},party:{n:'Party makeup',img:'party-glam'},festive:{n:'Karwa Chauth & festive',img:'karwa'},family:{n:'Family & bridesmaids',img:'party-saree'},hairdo:{n:'Bridal hairdo',img:'hair-gajra'},smooth:{n:'Hair smoothening',img:'hair-sleek'},highlights:{n:'Highlights & colour',img:'hair-highlights'},nails:{n:'Nail extensions & art',img:'nails'}};
+/* hero */
+const CAPS=[{k:'R3 Studios presents',h:'Roop Rang. <i>The Bridal Collection.</i>',s:'Bridal looks by Ritu, Chhatarpur.',p:'HD bridal makeup, hairdos and dupatta setting, at the studio, your venue or a destination wedding.',a:['#collection','Explore the collection']},
+ {k:'Engagement · Sangeet · Reception',h:'Every function, <i>its own look.</i>',s:'Soft glam to full glam.',p:'Camera-ready looks for every event in the wedding calendar, and for the family too.',a:['#services','See the looks']},
+ {k:'Hair · Nails',h:'Smooth hair. <i>Fresh sets.</i>',s:'The R3 transformation.',p:'Smoothening, glossing, highlights and bridal hairdos, plus nail extensions and art.',a:['#occasion','Hair & nails']}];
+let HS=0,ht;
+$('#dots').innerHTML=CAPS.map((_,i)=>`<button aria-label="Slide ${i+1}" data-h="${i}"></button>`).join('')+'<span id="hn">01 / 03</span>';
+function hero(i){HS=i;$$('.slide').forEach((s,k)=>s.classList.toggle('on',k===i));$$('#dots button').forEach((b,k)=>{b.classList.remove('on');if(k===i){void b.offsetWidth;b.classList.add('on')}});$('#hn').textContent='0'+(i+1)+' / 03';
+ const c=CAPS[i];$('#cap').innerHTML=`<span class="up">${c.k}</span><h1 class="d">${c.h}</h1><div class="sub">${c.s}</div><p>${c.p}</p><div class="row"><a class="bx wh" href="${c.a[0]}">${c.a[1]}</a><a class="bx" style="background:transparent;box-shadow:inset 0 0 0 1px #fff" href="#reserve">Book an appointment</a></div>`;
+ clearTimeout(ht);ht=setTimeout(()=>hero((HS+1)%3),6000)}
+$('#dots').onclick=e=>{const b=e.target.closest('[data-h]');if(b)hero(+b.dataset.h)};
+/* tall portraits */
+const TALL=[['bridal','Bridal','The bridal look','HD bridal makeup with hairdo, dupatta setting and jewellery placement.','bride-red'],['engagement','Engagement','The engagement look','Soft glam for ring ceremonies and photos, with curls or a sleek bun.','eng-teal'],['party','Party','The party look','Sangeet, cocktail and family functions, quick and camera-ready.','party-glam'],['smooth','Hair','The hair transformation','Smoothening and glossing for hair that is smooth, manageable and shiny.','hair-sleek2'],['nails','Nails','The nail set','Fresh extension sets and nail art, including bridal sets.','nails']];
+$('#tall').innerHTML=TALL.map((t,i)=>`<div class="tl ${i?'':'on'}" data-t="${i}" role="button" tabindex="0" aria-label="${t[1]}"><img src="${I(t[4])}" alt="${t[2]} by R3 Studios" loading="lazy"><span class="vt">${t[1]}</span><div class="in"><span class="up">0${i+1} · ${t[1]}</span><h3>${t[2]}</h3><p>${t[3]}</p><div class="row"><button class="bx wh" data-add="${t[0]}">Add to appointment</button></div></div></div>`).join('');
+$('#tall').addEventListener('click',e=>{if(e.target.closest('[data-add]'))return;const t=e.target.closest('.tl');if(t)$$('.tl').forEach(x=>x.classList.toggle('on',x===t))});
+$('#tall').addEventListener('mouseover',e=>{if(matchMedia('(hover:hover)').matches){const t=e.target.closest('.tl');if(t&&!t.classList.contains('on'))$$('.tl').forEach(x=>x.classList.toggle('on',x===t))}});
+$('#tall').addEventListener('keydown',e=>{if(e.key==='Enter'){const t=e.target.closest('.tl');if(t)t.click()}});
+/* collection rail */
+const COL=[['bride-red','The Red Bride','Classic red lehenga, kundan and a soft smoky eye','bridal'],['bride-green','The Emerald Bride','Pink and green, polki and a jewelled maang tikka','bridal'],['bride-pink','The Rani Pink Bride','Pastel pink jewellery and a soft glam finish','bridal'],['bride-gold','The Golden Bride','Ivory and gold with a glowing base','bridal'],['bride-veil','The Veil','Floral bun and a double dupatta setting','hairdo'],['karwa','The First Karwa Chauth','Festive peach with sindoor and a soft glow','festive'],['eng-silver','The Engagement','Silver lehenga, defined eyes, side curls','engagement'],['bride-pink2','The Reception','A second look for the evening','reception']];
+$('#rail').innerHTML=COL.map((c,i)=>`<article class="lk"><div class="ph"><img src="${I(c[0])}" alt="${c[1]} by R3 Studios" loading="lazy"><span class="no">LOOK ${String(i+1).padStart(2,'0')}</span></div><h4>${c[1]}</h4><p>${c[2]}</p><div class="ft"><span class="up" style="color:var(--mute);font-size:10.5px">${SVC[c[3]].n}</span><button class="add" data-add="${c[3]}">Add</button></div></article>`).join('');
+$$('.arr button').forEach(b=>b.onclick=()=>$('#rail').scrollBy({left:b.dataset.s*352,behavior:'smooth'}));
+/* occasion */
+$('#occ').innerHTML=[['hair-gajra','Bridal hair','Gajra braids, buns, florals','hairdo'],['hair-highlights','Colour','Highlights and dimension','highlights'],['hair-sleek','Smoothening','Smooth, shiny, manageable','smooth'],['nails','Nails','Extensions and nail art','nails']].map(o=>`<button class="oc" data-add="${o[3]}"><img src="${I(o[0])}" alt="${o[1]} at R3 Studios" loading="lazy"><span class="t"><span><b>${o[1]}</b><small>${o[2]}</small></span><span class="go">→</span></span></button>`).join('');
+/* instagram */
+$('#ig').innerHTML=['bride-green','party-curls','hair-gajra','eng-teal','nails','party-black'].map(k=>`<a target="_blank" rel="noopener" href="https://www.instagram.com/r3__studios/"><img src="${I(k)}" alt="R3 Studios on Instagram" loading="lazy"></a>`).join('');
+/* appointment state */
+let AP=[];const F={where:'At the studio',ppl:'Just me',date:null,time:'',name:'',phone:''};
+const inA=id=>AP.includes(id);
+function toggle(id){if(inA(id)){AP=AP.filter(x=>x!==id);toast(SVC[id].n+' removed')}else{AP.push(id);toast(SVC[id].n+' added to your appointment');const b=$('#resBtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump')}sync()}
+function sync(){$('#cnt').textContent=AP.length;$$('[data-add]').forEach(b=>{const on=inA(b.dataset.add);if(b.classList.contains('add')){b.classList.toggle('in',on);b.textContent=on?'Added ✓':'Add'}else if(b.classList.contains('bx'))b.textContent=on?'Added ✓':'Add to appointment'});
+ $('#svcChips').innerHTML=Object.entries(SVC).map(([k,v])=>`<button class="chip ${inA(k)?'on':''}" data-chip="${k}">${v.n}</button>`).join('');drawCal();if($('#drawer').classList.contains('on'))drawDrawer()}
+$('#svcChips').onclick=e=>{const c=e.target.closest('[data-chip]');if(c)toggle(c.dataset.chip)};
+const seg=(id,key)=>$('#'+id).onclick=e=>{const b=e.target.closest('.chip');if(!b)return;F[key]=b.textContent;$$('#'+id+' .chip').forEach(x=>x.classList.toggle('on',x===b));drawCal()};seg('where','where');seg('ppl','ppl');
+/* calendar */
+let VM=new Date();if(VM.getDate()>24)VM.setMonth(VM.getMonth()+1);VM.setDate(1);
+function drawCal(){const y=VM.getFullYear(),m=VM.getMonth(),first=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate(),t=new Date();t.setHours(0,0,0,0);
+ let g='';for(let i=0;i<first;i++)g+='<i></i>';
+ for(let d=1;d<=days;d++){const dt=new Date(y,m,d),past=dt<t,sel=F.date&&dt.getTime()===F.date.getTime();g+=`<button data-d="${d}" ${past?'disabled':''} class="${sel?'on':''} ${dt.getTime()===t.getTime()?'td':''}">${d}</button>`}
+ const ds=F.date?F.date.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'}):'';
+ $('#calBox').innerHTML=`<div class="hd"><button data-m="-1" aria-label="Previous month">‹</button><b>${VM.toLocaleDateString('en-IN',{month:'long',year:'numeric'})}</b><button data-m="1" aria-label="Next month">›</button></div>
+ <div class="cg">${['Mo','Tu','We','Th','Fr','Sa','Su'].map(x=>`<span>${x}</span>`).join('')}${g}</div>
+ <div class="slots">${['Early morning','Morning','Afternoon','Evening'].map(s=>`<button data-tm="${s}" class="${F.time===s?'on':''}">${s}</button>`).join('')}</div>
+ <div class="fl"><input id="nm" placeholder="Your name" value="${F.name}" autocomplete="name"><input id="ph" placeholder="Mobile number" inputmode="numeric" value="${F.phone}" autocomplete="tel"></div>
+ <div class="summ">${AP.length?`<b>${AP.map(k=>SVC[k].n).join(', ')}</b>`:'Pick at least one service'} · ${F.where} · ${F.ppl}${ds?` · <b>${ds}</b>`:''}${F.time?', '+F.time.toLowerCase():''}</div>
+ <p class="err" id="err">Please pick a service and a date, and add your name and a 10-digit mobile number.</p>
+ <button class="bx" id="send">Send to Ritu on WhatsApp</button>`;
+ $('#nm').oninput=e=>F.name=e.target.value;$('#ph').oninput=e=>F.phone=e.target.value;
+}
+$('#calBox').addEventListener('click',e=>{const m=e.target.closest('[data-m]');if(m){VM.setMonth(VM.getMonth()+ +m.dataset.m);const t=new Date();t.setDate(1);t.setHours(0,0,0,0);if(VM<t)VM=t;drawCal();return}
+ const d=e.target.closest('[data-d]');if(d&&!d.disabled){F.date=new Date(VM.getFullYear(),VM.getMonth(),+d.dataset.d);drawCal();return}
+ const s=e.target.closest('[data-tm]');if(s){F.time=s.dataset.tm;drawCal();return}
+ if(e.target.closest('#send'))send()});
+function send(){const ok=AP.length&&F.date&&F.name.trim()&&/^[6-9]\d{9}$/.test(F.phone.replace(/\D/g,'').slice(-10));$('#err').style.display=ok?'none':'block';if(!ok)return;
+ const m=`*Appointment request* (R3 Studios website)\n\nName: ${F.name}\nMobile: ${F.phone}\nDate: ${F.date.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'})}${F.time?', '+F.time:''}\nWhere: ${F.where}\nPeople: ${F.ppl}\n\nServices:\n${AP.map(k=>'• '+SVC[k].n).join('\n')}`;
+ window.open(wa(m),'_blank');closeD();$('#done').classList.add('on')}
+/* drawer */
+function drawDrawer(){$('#drawer').innerHTML=`<div class="dh"><b>Your appointment</b><button class="x" data-close aria-label="Close">×</button></div><div class="db">${AP.length?AP.map(k=>`<div class="li"><img src="${I(SVC[k].img)}" alt=""><div><b>${SVC[k].n}</b><small>Price on WhatsApp</small></div><button class="rm" data-rm="${k}">Remove</button></div>`).join(''):`<div class="empty"><b>Nothing added yet.</b>Open a look and tap "Add".</div>`}</div><div class="df"><a class="bx" href="#reserve" data-close>Choose date &amp; time</a></div>`}
+function openD(){drawDrawer();$('#drawer').classList.add('on');$('#scrim').classList.add('on')}
+function closeD(){$('#drawer').classList.remove('on');$('#scrim').classList.remove('on')}
+$('#resBtn').onclick=openD;
+document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a){e.preventDefault();toggle(a.dataset.add);return}const r=e.target.closest('[data-rm]');if(r){toggle(r.dataset.rm);return}if(e.target.closest('[data-close]')||e.target===$('#scrim'))closeD()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeD()});
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1700)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});$$('.reveal').forEach(el=>io.observe(el));setTimeout(()=>$$('.reveal').forEach(el=>el.classList.add('in')),2500);
+hero(0);sync();
+</script>
+</body></html>
